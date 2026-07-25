@@ -5,7 +5,7 @@ st.set_page_config(page_title="IRCTC Customer Care Chatbot", page_icon="🚆")
 st.title("🚆 IRCTC Customer Care Chatbot")
 
 # ---------- API KEY ----------
-API_KEY = ""  # <-- paste your API key here
+API_KEY = st.secrets["GEMINI_API_KEY"]  # <-- paste your API key here
 
 # ---------- LOAD KB ----------
 with open("irctc document.txt", "r") as f:

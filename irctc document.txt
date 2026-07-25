@@ -1,0 +1,120 @@
+IRCTC RULES & REGULATIONS - Q&A DATASET
+
+=== Booking ===
+
+Q: What is an I-ticket?
+A: An I-ticket is a railway reservation booked online for which a printed ticket on standard stationery is dispatched to the customer by courier. It must be used as the authority to travel.
+
+Q: What is an E-ticket?
+A: An E-ticket is a railway reservation booked online where the customer prints an Electronic Reservation Slip (ERS), which along with a valid photo ID acts as the authority to travel.
+
+Q: What is a Tatkal ticket?
+A: A Tatkal ticket is booked under the Tatkal quota by paying an extra premium charge, allowing last-minute reservation closer to the travel date.
+
+Q: How many berths can I book in a single transaction?
+A: A maximum of six berths or seats can be booked at a time for a specified journey between two stations, subject to distance restrictions.
+
+Q: What documents are required for e-ticket travel?
+A: Passengers must carry the printed or mobile ERS along with one valid original photo ID proof accepted by Indian Railways.
+
+Q: When does Tatkal booking open?
+A: Tatkal booking opens one day before the actual date of journey, excluding the day of journey, from 10 AM for AC classes and 11 AM for non-AC classes.
+
+Q: Can foreign tourists book tickets under a special quota?
+A: Yes, Indian Railways provides a Foreign Tourist Quota for select trains to help international travellers get confirmed reservations.
+
+
+=== Cancellation ===
+
+Q: How can I cancel an e-ticket?
+A: E-tickets can be cancelled online through the IRCTC website or app any time before the chart preparation, and the refund is processed automatically.
+
+Q: How can I cancel an I-ticket?
+A: I-tickets must be cancelled in person at a railway reservation counter since they were issued as physical tickets.
+
+Q: Is partial cancellation allowed?
+A: Yes, Indian Railways allows partial cancellation of a group booking, and the fare for the cancelled passengers is refunded as per rules.
+
+Q: What happens if I miss my train due to negligence?
+A: No refund is provided if a passenger misses the train due to their own negligence, unless the station master approves a partial refund in an emergency with valid proof.
+
+Q: What is the cancellation charge for confirmed tickets?
+A: Cancellation charges depend on the class of travel and how close to departure the ticket is cancelled; charges increase as the departure time nears.
+
+Q: Can a Tatkal ticket be cancelled for a refund?
+A: Confirmed Tatkal tickets are generally not eligible for a refund on cancellation, except in specific cases like train cancellation by Railways.
+
+
+=== Refund ===
+
+Q: How long does an e-ticket refund take?
+A: Refunds for e-tickets are usually credited back to the original payment source within 3 to 7 working days after cancellation.
+
+Q: What is a TDR and when is it filed?
+A: A Ticket Deposit Receipt (TDR) is filed when a passenger could not travel on a confirmed ticket or the train was delayed or cancelled, to claim a refund after the ticket could not be cancelled online in time.
+
+Q: What happens if my waitlisted ticket does not get confirmed?
+A: If a waitlisted e-ticket does not get confirmed, it is automatically cancelled and the full fare is refunded to the passenger.
+
+
+=== Waitlist ===
+
+Q: What is RAC status?
+A: RAC (Reservation Against Cancellation) means the passenger gets a shared berth and is allowed to travel, with a chance of getting a full berth if a confirmed passenger cancels.
+
+Q: Can a fully waitlisted e-ticket holder board the train?
+A: No, if an e-ticket remains fully waitlisted after chart preparation, the passenger is not permitted to board the train.
+
+Q: How is the waitlist different for counter tickets?
+A: Counter (I-ticket) waitlisted passengers may still be allowed to board and regularize their status with the ticket checker, unlike e-ticket holders.
+
+
+=== Travel Rules ===
+
+Q: What ID proofs are accepted for travel?
+A: Accepted IDs include Aadhaar card, passport, PAN card, driving license, voter ID, and a few other government-issued photo IDs.
+
+Q: Is smoking allowed on trains?
+A: No, smoking is strictly prohibited inside train coaches and railway premises under Indian Railway rules.
+
+Q: What items are prohibited on trains?
+A: Prohibited items include inflammable substances, explosives, firearms without permit, stoves, and other hazardous materials.
+
+Q: Are pets allowed on trains?
+A: Pets are generally allowed only in specific luggage/brake vans on select trains and not inside passenger coaches, subject to prior booking.
+
+Q: What is the rule about using phones or music at night?
+A: Passengers are asked not to talk loudly on the phone or play music without headphones, especially during night hours, to avoid disturbing others.
+
+Q: What is the permissible luggage limit?
+A: Free luggage allowance varies by class, typically ranging from 35 kg to 70 kg, with excess luggage charged extra or required to be booked separately.
+
+
+=== Agents ===
+
+Q: What is required to register as an IRCTC authorized agent?
+A: Agents must complete registration with Aadhaar and PAN verification, follow IRCTC's rules strictly, and display their authorization certificate.
+
+Q: Can agents resell tickets at a higher price?
+A: No, transfer and resale of tickets for profit is strictly prohibited and punishable under Indian Railway Rules Section 143.
+
+Q: Can agents use the IRCTC logo on their own materials?
+A: No, agents are prohibited from printing the IRCTC logo on visiting cards, letterheads, or reservation forms.
+
+
+=== General ===
+
+Q: What is PRS?
+A: PRS stands for Passenger Reservation System, the platform used by Indian Railways to manage ticket bookings and reservations.
+
+Q: What is NTES used for?
+A: The National Train Enquiry System (NTES) provides real-time information on train running status, schedules, and delays across Indian Railways.
+
+Q: Can I change the boarding point after booking?
+A: Yes, the boarding point can be changed online up to 24 hours before the scheduled departure of the train from the original boarding station.
+
+Q: Can a ticket be transferred to a family member?
+A: Yes, but only in specific cases like government duty or medical emergency, and it must be done at least 24 hours before departure at the reservation counter.
+
+Q: What happens if the train is delayed by more than 3 hours?
+A: If a train is delayed by more than 3 hours and the passenger chooses not to travel, a full refund of the ticket fare can be claimed via TDR.
